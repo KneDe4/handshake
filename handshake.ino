@@ -94,7 +94,7 @@ volatile LedState ledState = LS_BLUE;
 #include <freertos/FreeRTOS.h>
 #include <freertos/task.h>
 #include <freertos/semphr.h>
-
+#undef HEX
 // ── libnet80211 sanity check override — required for raw TX (deauth) ─────────
 extern "C" int ieee80211_raw_frame_sanity_check(int32_t a, int32_t b, int32_t c) {
   (void)a; (void)b; (void)c; return 0;
